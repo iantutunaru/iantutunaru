@@ -1,15 +1,14 @@
 # Ianis Tutunaru
 
-I make games. In Unity I write the C# by hand. I also build games and tools with AI coding agents. There I decide what gets built, test it and accept or reject the result, and the agent writes the code. The two lists below say which is which.
+I make games. In Unity I write the C# myself. I also build games and tools with AI coding agents. There I decide what gets built, test it and accept or reject the result, and the agent writes the code. The two lists below say which is which.
 
 ## Built with an AI coding agent
 
-- [ai-agent-setup](https://github.com/iantutunaru/ai-agent-setup): one shared set of rules and 19 skills that every project of mine loads into Claude Code or the ChatGPT desktop app.
 - [Frogxel3D_HTML](https://github.com/iantutunaru/Frogxel3D_HTML): a couch party brawler prototype for 2 to 4 players. [Play it in the browser](https://iantutunaru.github.io/Frogxel3D_HTML/).
 - [property-listing-pipeline](https://github.com/iantutunaru/property-listing-pipeline): built for and used in a real estate office. It turns a folder of photos and title deeds into edited listing photos, a market appraisal and listing texts.
 - All That Glitters Is Gold!: a three-lane endless runner in Unity 6. [Play it in the browser](https://play.unity.com/en/games/a180924c-8078-4b01-b348-b460cdcef402/all-that-glitters-is-gold).
 
-## Written by hand
+## Code I wrote myself
 
 - [2D-Space-Shooter](https://github.com/iantutunaru/2D-Space-Shooter) (C#, Unity): built alone in 14 days, 49 scripts, 2,074 lines. [Play it in the browser](https://play.unity.com/en/games/7b6960d2-b231-4c00-a763-d2136cc56bde/2d-space-shooter).
 - [Mini-Jam-193-Hunters](https://github.com/iantutunaru/Mini-Jam-193-Hunters) (C#, Unity): Vermin: Lapine's Revenge, made in 72 hours by a team of seven that I led. [Jam page](https://itch.io/jam/mini-jam-193-hunters/rate/3883969).
