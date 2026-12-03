@@ -7,7 +7,7 @@ I make games. In Unity I write the C# myself. I also build games and tools with 
 - [Project-Sushi-Belt](https://github.com/iantutunaru/Project-Sushi-Belt): Sushi Parade, a one-tap sushi belt puzzle for phone browsers with 20 levels, built in under a week. The repo holds every ticket, decision and cost. [Play it in the browser](https://iantutunaru.itch.io/sushi-parade) or [watch the trailer](https://youtu.be/qg6dI57UkxM).
 - [Frogxel3D_HTML](https://github.com/iantutunaru/Frogxel3D_HTML): a couch party brawler prototype for 2 to 4 players. [Play it in the browser](https://iantutunaru.github.io/Frogxel3D_HTML/).
 - [property-listing-pipeline](https://github.com/iantutunaru/property-listing-pipeline): built for and used in a real estate office. It turns a folder of photos and title deeds into edited listing photos, a market appraisal and listing texts.
-- All That Glitters Is Gold!: a three-lane endless runner in Unity 6. [Play it in the browser](https://play.unity.com/en/games/a180924c-8078-4b01-b348-b460cdcef402/all-that-glitters-is-gold).
+- [All That Glitters Is Gold!](https://github.com/iantutunaru/All-That-Glitters-Is-Gold): a three-lane endless runner in Unity 6. [Play it in the browser](https://play.unity.com/en/games/a180924c-8078-4b01-b348-b460cdcef402/all-that-glitters-is-gold).
 
 ## Code I wrote myself
 
