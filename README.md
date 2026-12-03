@@ -1,13 +1,16 @@
 # Ianis Tutunaru
 
-I make games. In Unity I write the C# myself. I also build games and tools with AI coding agents. There I decide what gets built, test it and accept or reject the result, and the agent writes the code. The two lists below say which is which.
+I make games. In Unity I write the C# myself. I also build games and tools with AI coding agents. There I decide what gets built, test it and accept or reject the result, and the agent writes the code. The lists below say which is which.
 
 ## Built with an AI coding agent
 
 - [Project-Sushi-Belt](https://github.com/iantutunaru/Project-Sushi-Belt): Sushi Parade, a one-tap sushi belt puzzle for phone browsers with 20 levels, built in under a week. The repo holds every ticket, decision and cost. [Play it in the browser](https://iantutunaru.itch.io/sushi-parade) or [watch the trailer](https://youtu.be/qg6dI57UkxM).
 - [Frogxel3D_HTML](https://github.com/iantutunaru/Frogxel3D_HTML): a couch party brawler prototype for 2 to 4 players. [Play it in the browser](https://iantutunaru.github.io/Frogxel3D_HTML/).
 - [property-listing-pipeline](https://github.com/iantutunaru/property-listing-pipeline): built for and used in a real estate office. It turns a folder of photos and title deeds into edited listing photos, a market appraisal and listing texts.
-- [All That Glitters Is Gold!](https://github.com/iantutunaru/All-That-Glitters-Is-Gold): a three-lane endless runner in Unity 6. [Play it in the browser](https://play.unity.com/en/games/a180924c-8078-4b01-b348-b460cdcef402/all-that-glitters-is-gold).
+
+## Typed by me, proposed by an AI coding agent
+
+- [All-That-Glitters-Is-Gold](https://github.com/iantutunaru/All-That-Glitters-Is-Gold) (C#, Unity 6): a three-lane endless runner. I designed it, typed every line and built the scenes. The agent proposed most of the code in chat and reviewed it, and the README has the count. [Play it in the browser](https://iantutunaru.itch.io/all-that-glitters-is-gold).
 
 ## Code I wrote myself
 
