@@ -11,7 +11,7 @@ I make games. In Unity I write the C# myself. I also build games and tools with 
 
 ## Code I wrote myself
 
-- [2D-Space-Shooter](https://github.com/iantutunaru/2D-Space-Shooter) (C#, Unity): built alone in 14 days, 49 scripts, 2,074 lines. [Play it in the browser](https://play.unity.com/en/games/7b6960d2-b231-4c00-a763-d2136cc56bde/2d-space-shooter).
+- [2D-Space-Shooter](https://github.com/iantutunaru/2D-Space-Shooter) (C#, Unity): built alone in 14 days, 49 scripts, 2,074 lines. [Play it in the browser](https://iantutunaru.itch.io/2d-space-shooter).
 - [Mini-Jam-193-Hunters](https://github.com/iantutunaru/Mini-Jam-193-Hunters) (C#, Unity): Vermin: Lapine's Revenge, made in 72 hours by a team of seven that I led. [Jam page](https://itch.io/jam/mini-jam-193-hunters/rate/3883969).
 - [frogxel](https://github.com/iantutunaru/frogxel) (C#, Unity): a local arcade game for up to four players, made with three others. I wrote the player controller and the game, time and pause managers.
 - [power-cut](https://github.com/iantutunaru/power-cut) (Java, Android): my final-year project, an app for tracking household electricity use.
