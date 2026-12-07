@@ -6,6 +6,7 @@ I make games. In Unity I write the C# myself. I also build games and tools with 
 
 - [Project-Sushi-Belt](https://github.com/iantutunaru/Project-Sushi-Belt): Sushi Parade, a one-tap sushi belt puzzle for phone browsers with 20 levels, built in under a week. The repo holds every ticket, decision and cost. [Play it in the browser](https://iantutunaru.itch.io/sushi-parade) or [watch the trailer](https://youtu.be/qg6dI57UkxM).
 - [Frogxel3D_HTML](https://github.com/iantutunaru/Frogxel3D_HTML): a couch party brawler prototype for 2 to 4 players. [Play it in the browser](https://iantutunaru.github.io/Frogxel3D_HTML/).
+- [Text-RPG-game](https://github.com/iantutunaru/Text-RPG-game): Roma, a text RPG of ancient Rome narrated by a local AI model, while the game's code rolls the dice. I designed and playtested it; Claude Code wrote the code. [Watch a session](https://youtu.be/Sd06mvBdHYs).
 - [property-listing-pipeline](https://github.com/iantutunaru/property-listing-pipeline): built for and used in a real estate office. It turns a folder of photos and title deeds into edited listing photos, a market appraisal and listing texts.
 
 ## Typed by me, proposed by an AI coding agent
